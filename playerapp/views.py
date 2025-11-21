@@ -11,7 +11,7 @@ from.serializers import PlayerSerializer
 def get_all_players_api(request):
     players = Player.objects.all()
     serializer = PlayerSerializer(players, many=True)
-    return Response(serializer.data)
+    return Response(serializer.data,"hell, vasu! This is anu.")
 
     
 @api_view(['POST'])
